@@ -29,13 +29,22 @@ const experiences = [
     stack: ["C", "FreeRTOS"],
   },
   {
-    period: "2025.10 - Present",
+    period: "2025.10 - 2026.03",
     role: "Data Science Intern",
-    company: "Matsuo Institute Inc.",
+    company: "Matsuo Institute, Inc.",
     url: "https://matsuo-institute.com",
     description:
       "Developing software for the construction industry. Working on a RAG system using AWS and FastAPI to provide relevant information from large document datasets.",
     stack: ["FastAPI", "AWS", "Git", "GitHub"],
+  },
+  {
+    period: "2026.3 - Present",
+    role: "Student Engineer of System Software",
+    company: "TIER IV, Inc.",
+    url: "https://tier4.jp",
+    description:
+      "Researching system software to improve the real-time behavior of Autoware. Currently evaluating system-level approaches for ROS-based Autoware, including impact analysis and benchmarking for real-time performance.",
+    stack: ["C++", "Linux", "ROS", "Autoware"],
   },
 ];
 
