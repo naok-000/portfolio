@@ -6,13 +6,51 @@
     <meta name="description" content="{{ .Site.Params.description }}">
     <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
     <link rel="stylesheet" href="{{ "css/main.css" | relURL }}">
+    <link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | relURL }}">
+    <script>
+      (function() {
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      })();
+    </script>
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="{{ .Site.Home.RelPermalink }}" aria-label="{{ .Site.Title }}">
-        <span class="brand__mark">/nk</span>
-        <span>{{ .Site.Title }}</span>
-      </a>
+      <div class="site-header__top">
+        <a class="brand" href="{{ .Site.Home.RelPermalink }}" aria-label="{{ .Site.Title }}">
+          <span class="brand__mark">/nk</span>
+          <span>{{ .Site.Title }}</span>
+        </a>
+        <div class="header-controls">
+          <div class="language-switcher" aria-label="Language switcher">
+            {{ range .AllTranslations }}
+              <a href="{{ .RelPermalink }}"{{ if eq .Language.Lang $.Site.Language.Lang }} aria-current="true"{{ end }}>
+                {{ .Language.Lang }}
+              </a>
+            {{ end }}
+          </div>
+          <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+            <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+            <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
       <nav class="site-nav" aria-label="Primary navigation">
         <a href="#about">{{ i18n "nav_about" }}</a>
         <a href="#experience">{{ i18n "nav_experience" }}</a>
@@ -23,13 +61,6 @@
         <a href="#interests">{{ i18n "nav_interests" }}</a>
         <a href="#contact">{{ i18n "nav_contact" }}</a>
       </nav>
-      <div class="language-switcher" aria-label="Language switcher">
-        {{ range .AllTranslations }}
-          <a href="{{ .RelPermalink }}"{{ if eq .Language.Lang $.Site.Language.Lang }} aria-current="true"{{ end }}>
-            {{ .Language.Label }}
-          </a>
-        {{ end }}
-      </div>
     </header>
 
     <main>
@@ -40,5 +71,6 @@
       <p>&copy; {{ now.Format "2006" }} {{ .Site.Params.author }}</p>
       <a href="{{ .Site.Params.github }}">GitHub</a>
     </footer>
+    <script src="{{ "js/theme.js" | relURL }}" defer></script>
   </body>
 </html>
