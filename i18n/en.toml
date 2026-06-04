@@ -1,0 +1,68 @@
+[nav_about]
+other = "About"
+
+[nav_experience]
+other = "Experience"
+
+[nav_skills]
+other = "Skills"
+
+[nav_projects]
+other = "Projects"
+
+[nav_research]
+other = "Research"
+
+[nav_publications]
+other = "Publications"
+
+[nav_interests]
+other = "Interests"
+
+[nav_contact]
+other = "Contact"
+
+[section_experience]
+other = "Experience"
+
+[section_skills]
+other = "Skills"
+
+[section_projects]
+other = "Projects"
+
+[section_research]
+other = "Research"
+
+[section_publications]
+other = "Publications"
+
+[section_interests]
+other = "Current Interests"
+
+[section_contact]
+other = "Contact"
+
+[intro_experience]
+other = "Education, research, and internships arranged chronologically, with roles and technologies kept easy to scan."
+
+[intro_skills]
+other = "Technologies I use across system software, embedded work, backend, frontend, and product development."
+
+[intro_projects]
+other = "Selected work with implementation scope, technical decisions, and outcomes."
+
+[intro_research]
+other = "Research themes and technical areas I am currently exploring."
+
+[intro_publications]
+other = "Talks, presentations, and papers will be added here."
+
+[intro_interests]
+other = "Technologies I am actively following or learning beyond current work."
+
+[contact_copy]
+other = "Reach me through GitHub, LinkedIn, X, or email."
+
+[open_link]
+other = "Open"

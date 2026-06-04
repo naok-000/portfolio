@@ -1,0 +1,31 @@
+baseURL = "https://naok-000.github.io/portfolio/"
+title = "Kobayashi Naotaro"
+defaultContentLanguage = "ja"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[params]
+  author = "Kobayashi Naotaro"
+  github = "https://github.com/naok-000"
+  linkedin = "https://www.linkedin.com/in/naotaro-kobayashi-48830631a/"
+  x = "https://x.com/nao_k000"
+  email = "naotaro.kobayashi.000@gmail.com"
+
+[languages]
+  [languages.ja]
+    locale = "ja-JP"
+    label = "日本語"
+    contentDir = "content/ja"
+    weight = 1
+    title = "小林 直太郎"
+    [languages.ja.params]
+      description = "システムソフトウェアとフルスタック Web 開発に取り組む小林直太郎のポートフォリオ"
+
+  [languages.en]
+    locale = "en-US"
+    label = "English"
+    contentDir = "content/en"
+    weight = 2
+    title = "Kobayashi Naotaro"
+    [languages.en.params]
+      description = "Portfolio of Kobayashi Naotaro, focused on system software and full-stack web development"

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="{{ .Site.Language.Lang }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{ .Site.Params.description }}">
+    <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
+    <link rel="stylesheet" href="{{ "css/main.css" | relURL }}">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="{{ .Site.Home.RelPermalink }}" aria-label="{{ .Site.Title }}">
+        <span class="brand__mark">nk</span>
+        <span>{{ .Site.Title }}</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#about">{{ i18n "nav_about" }}</a>
+        <a href="#experience">{{ i18n "nav_experience" }}</a>
+        <a href="#skills">{{ i18n "nav_skills" }}</a>
+        <a href="#projects">{{ i18n "nav_projects" }}</a>
+        <a href="#research">{{ i18n "nav_research" }}</a>
+        <a href="#publications">{{ i18n "nav_publications" }}</a>
+        <a href="#interests">{{ i18n "nav_interests" }}</a>
+        <a href="#contact">{{ i18n "nav_contact" }}</a>
+      </nav>
+      <div class="language-switcher" aria-label="Language switcher">
+        {{ range .AllTranslations }}
+          <a href="{{ .RelPermalink }}"{{ if eq .Language.Lang $.Site.Language.Lang }} aria-current="true"{{ end }}>
+            {{ .Language.Label }}
+          </a>
+        {{ end }}
+      </div>
+    </header>
+
+    <main>
+      {{ block "main" . }}{{ end }}
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; {{ now.Format "2006" }} {{ .Site.Params.author }}</p>
+      <a href="{{ .Site.Params.github }}">GitHub</a>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+{{ define "main" }}
+  <article class="section standalone-page">
+    <div class="section__header">
+      <p class="eyebrow">{{ .Section }}</p>
+      <h1>{{ .Title }}</h1>
+      {{ with .Params.summary }}<p>{{ . }}</p>{{ end }}
+    </div>
+    <div class="standalone-page__content">
+      {{ .Content }}
+    </div>
+  </article>
+{{ end }}
