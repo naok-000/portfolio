@@ -1,59 +1,29 @@
 {{ define "main" }}
-  <section id="about" class="hero">
-    <div class="hero__body">
-      <p class="eyebrow">{{ .Params.eyebrow }}</p>
-      <h1>{{ .Params.name }}</h1>
-      <p class="headline">{{ .Params.headline }}</p>
-      <div class="lead">
-        {{ .Content }}
-      </div>
-      <div class="hero__actions">
-        <a class="button button--primary" href="#projects">{{ .Params.primaryCta }}</a>
-        <a class="button" href="{{ .Site.Params.github }}">GitHub</a>
-      </div>
-    </div>
-    <aside class="profile-panel" aria-label="Profile summary">
-      <img src="{{ "images/profile.jpg" | relURL }}" alt="{{ .Params.avatarAlt }}">
-      <dl>
-        <div>
-          <dt>{{ .Params.roleLabel }}</dt>
-          <dd>{{ .Params.role }}</dd>
+  <div class="homepage-layout">
+    <header class="profile-head">
+      {{ with .Params.name }}
+        <img class="profile-avatar" src="{{ "images/profile.jpg" | relURL }}" alt="{{ . }}">
+      {{ end }}
+      <div class="profile-meta">
+        <h1>{{ .Params.name }}</h1>
+        <p class="headline">{{ .Params.headline }}</p>
+        <div class="profile-details">
+          {{ with .Params.role }}<div><strong>Role:</strong> {{ . }}</div>{{ end }}
+          {{ with .Params.location }}<div><strong>Location:</strong> {{ . }}</div>{{ end }}
+          {{ with .Params.status }}<div><strong>Status:</strong> {{ . }}</div>{{ end }}
         </div>
-        <div>
-          <dt>{{ .Params.locationLabel }}</dt>
-          <dd>{{ .Params.location }}</dd>
-        </div>
-        <div>
-          <dt>{{ .Params.statusLabel }}</dt>
-          <dd>{{ .Params.status }}</dd>
-        </div>
-      </dl>
-      <ul class="highlight-list">
-        {{ range .Params.highlights }}
-          <li>{{ . }}</li>
+        {{ with .Params.highlights }}
+          <ul class="highlight-list">
+            {{ range . }}
+              <li>{{ . }}</li>
+            {{ end }}
+          </ul>
         {{ end }}
-      </ul>
-    </aside>
-  </section>
+      </div>
+    </header>
 
-  {{ partial "section-list.html" (dict "id" "experience" "title" (i18n "section_experience") "intro" (i18n "intro_experience") "pages" (where .Site.RegularPages "Section" "experience") "variant" "timeline") }}
-  {{ partial "section-list.html" (dict "id" "skills" "title" (i18n "section_skills") "intro" (i18n "intro_skills") "pages" (where .Site.RegularPages "Section" "skills") "variant" "skills") }}
-  {{ partial "section-list.html" (dict "id" "projects" "title" (i18n "section_projects") "intro" (i18n "intro_projects") "pages" (where .Site.RegularPages "Section" "projects") "variant" "grid") }}
-  {{ partial "section-list.html" (dict "id" "research" "title" (i18n "section_research") "intro" (i18n "intro_research") "pages" (where .Site.RegularPages "Section" "research") "variant" "grid") }}
-  {{ partial "section-list.html" (dict "id" "publications" "title" (i18n "section_publications") "intro" (i18n "intro_publications") "pages" (where .Site.RegularPages "Section" "publications") "variant" "list") }}
-  {{ partial "section-list.html" (dict "id" "interests" "title" (i18n "section_interests") "intro" (i18n "intro_interests") "pages" (where .Site.RegularPages "Section" "interests") "variant" "grid") }}
-
-  <section id="contact" class="section contact-section">
-    <div class="section__header">
-      <p class="eyebrow">Contact</p>
-      <h2>{{ i18n "section_contact" }}</h2>
-      <p>{{ i18n "contact_copy" }}</p>
+    <div class="portfolio-content">
+      {{ .Content }}
     </div>
-    <div class="contact-links">
-      <a href="{{ .Site.Params.github }}">GitHub</a>
-      <a href="{{ .Site.Params.linkedin }}">LinkedIn</a>
-      <a href="{{ .Site.Params.x }}">X</a>
-      <a href="mailto:{{ .Site.Params.email }}">Email</a>
-    </div>
-  </section>
+  </div>
 {{ end }}
