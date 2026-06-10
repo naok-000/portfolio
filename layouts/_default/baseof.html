@@ -51,15 +51,16 @@
           </button>
         </div>
       </div>
+      {{ $home := .Site.Home.RelPermalink }}
       <nav class="site-nav" aria-label="Primary navigation">
-        <a href="#about">{{ i18n "nav_about" }}</a>
-        <a href="#experience">{{ i18n "nav_experience" }}</a>
-        <a href="#skills">{{ i18n "nav_skills" }}</a>
-        <a href="#projects">{{ i18n "nav_projects" }}</a>
-        <a href="#research">{{ i18n "nav_research" }}</a>
-        <a href="#publications">{{ i18n "nav_publications" }}</a>
-        <a href="#interests">{{ i18n "nav_interests" }}</a>
-        <a href="#contact">{{ i18n "nav_contact" }}</a>
+        <a href="{{ $home }}#about">{{ i18n "nav_about" }}</a>
+        <a href="{{ $home }}#experience">{{ i18n "nav_experience" }}</a>
+        <a href="{{ $home }}#skills">{{ i18n "nav_skills" }}</a>
+        <a href="{{ $home }}#projects">{{ i18n "nav_projects" }}</a>
+        <a href="{{ $home }}#research">{{ i18n "nav_research" }}</a>
+        <a href="{{ $home }}#publications">{{ i18n "nav_publications" }}</a>
+        <a href="{{ $home }}#interests">{{ i18n "nav_interests" }}</a>
+        <a href="{{ $home }}#contact">{{ i18n "nav_contact" }}</a>
       </nav>
     </header>
 

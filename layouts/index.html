@@ -1,6 +1,6 @@
 {{ define "main" }}
   <div class="homepage-layout">
-    <header class="profile-head">
+    <header id="about" class="profile-head">
       {{ with .Params.name }}
         <img class="profile-avatar" src="{{ "images/profile.jpg" | relURL }}" alt="{{ . }}">
       {{ end }}
