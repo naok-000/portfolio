@@ -116,7 +116,7 @@ AWS と FastAPI を用いた RAG システムを開発．
 ## 制作物 {#projects}
 
 ### portfolio (Active)
-採用担当者が読みやすく，Markdown で更新しやすいポートフォリオサイト．
+経験，制作物，研究を整理し，Markdown で更新しやすいポートフォリオサイト．
 
 - Hugo と Markdown でコンテンツを管理．
 - Nix flake と direnv で開発環境を固定．
@@ -127,22 +127,24 @@ AWS と FastAPI を用いた RAG システムを開発．
 [詳細](projects/portfolio/) / [GitHub](https://github.com/naok-000/portfolio) / [Demo](https://naok-000.github.io/portfolio/)
 
 ### gpu-reservation (Archived)
-共有 GPU 環境向けの予約システム．自然言語で予約でき，利用目的から優先度を自動設定します．
+研究室の共有 GPU サーバを対象に，予約管理，AI 入力支援，競合時の優先度判定を組み合わせた Web アプリケーション．
 
-- Matsuo Lab の講座で優秀プロジェクトとして選出．
-- 自然言語入力，予約管理，優先度付けを組み合わせた Web アプリケーションです．
+- 東大松尾研 AI エンジニアリング実践講座 2025 の最終課題として開発．
+- 自然言語から予約フォームを自動入力し，ユーザーが確認した内容を基に予約と競合調整を行います．
+- 取り下げ要対応の予約はステータスで可視化し，Slack 通知にも対応しました．
 
-`FastAPI` `Nuxt` `SQLite` `Docker` `Foundation LLM`
+`FastAPI` `Nuxt` `SQLite` `Docker` `Google Gemini` `Slack API`
 
 [詳細](projects/gpu-reservation/)
 
 ### taskflow (Archived)
-Express，EJS，MongoDB で作成したシンプルなタスク管理 Web アプリケーション．
+プロジェクトごとにタスクを管理できる，Express，EJS，MongoDB 製の Web アプリケーション．
 
-- 初めて制作したフルスタック Web アプリケーション．
-- ユーザー認証，タスク CRUD，レスポンシブ UI を実装しました．
+- 初めて制作したフルスタック Web アプリケーションです．
+- ユーザー認証，プロジェクト CRUD，タスク CRUD，状態別の分類表示を実装しました．
+- 入力検証や HTML エスケープなど，公開を意識した基本的な安全対策も加えました．
 
-`Express` `EJS` `MongoDB`
+`Express` `EJS` `MongoDB` `Passport` `Joi` `Bootstrap`
 
 [詳細](projects/taskflow/) / [GitHub](https://github.com/naok-000/taskflow) / [Demo](https://taskflow-qoay.onrender.com/)
 

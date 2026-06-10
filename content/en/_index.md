@@ -87,7 +87,7 @@ Interested in everyday development tooling and reproducible environments. I care
 ## Projects {#projects}
 
 ### portfolio (Active)
-A portfolio site designed to be readable for recruiters and easy to update with Markdown.
+A portfolio site that organizes my experience, projects, and research while staying easy to update with Markdown.
 
 - Manages content with Hugo and Markdown.
 - Uses Nix flakes and direnv for a reproducible development environment.
@@ -98,20 +98,22 @@ A portfolio site designed to be readable for recruiters and easy to update with 
 [GitHub](https://github.com/naok-000/portfolio) / [Demo](https://naok-000.github.io/portfolio/)
 
 ### gpu-reservation (Archived)
-A GPU reservation system for shared computing environments with natural-language booking and purpose-based priority assignment.
+A web app for shared lab GPU servers, combining reservation management, AI-assisted form filling, and conflict-time priority scoring.
 
-- Selected as an outstanding project in a Matsuo Lab course.
-- Combines natural language input, reservation management, and priority assignment.
+- Built as the final project for the University of Tokyo Matsuo Lab AI Engineering Practice course in 2025.
+- Extracts reservation fields from natural language, then lets users confirm the form before submission.
+- Visualizes reservation states such as confirmed, held, and withdrawal required, with Slack notifications for conflicts.
 
-`FastAPI` `Nuxt` `SQLite` `Docker` `Foundation LLM`
+`FastAPI` `Nuxt` `SQLite` `Docker` `Google Gemini` `Slack API`
 
 ### taskflow (Archived)
-A simple task management web app built with Express, EJS, and MongoDB.
+A project-based task management web app built with Express, EJS, and MongoDB.
 
 - My first full-stack web application.
-- Implemented user authentication, task CRUD operations, and responsive UI.
+- Implemented user authentication, project CRUD, task CRUD, status-based task views, and responsive UI.
+- Added basic production-facing concerns such as validation, HTML escaping, and error handling.
 
-`Express` `EJS` `MongoDB`
+`Express` `EJS` `MongoDB` `Passport` `Joi` `Bootstrap`
 
 [GitHub](https://github.com/naok-000/taskflow) / [Demo](https://taskflow-qoay.onrender.com/)
 
