@@ -13,37 +13,73 @@ highlights:
   - "C / C++"
   - "Linux / ROS"
   - "FastAPI / Nuxt"
-  - "Nix / Emacs"
 ---
-低レイヤやリアルタイム性に関心を持ちながら，Web アプリケーションの設計・実装にも取り組んでいます．
+
+低レイヤ技術やリアルタイム性に関心を持ちながら，Web アプリケーションの設計・実装にも取り組んでいます．
 研究では組込み・自動運転領域のシステムソフトウェアを扱い，インターンや個人開発ではユーザーに届くプロダクト実装を経験してきました．
 
-## 経験 {#experience}
+## 活動年表 {#experience}
 
-### Student Engineer of System Software | TIER IV, Inc.
-**2026.03 - Present**
-*Autoware のリアルタイム性改善に向けたシステムソフトウェアを研究．*
+### 学生エンジニア
+**2026.03 - Present，[株式会社ティアフォー](https://tier4.jp/)**
+Autoware のリアルタイム性改善に向けたシステムソフトウェアを研究．  
+[詳細](experience/tier-iv/)
 
-- ROS ベースの Autoware に対して，システムレベルのアプローチによる性能影響を評価．
-- ベンチマーク，影響分析，リアルタイム性改善に関心を持って取り組んでいます．
+### 長期インターンシップ
+**2025.10 - 2026.03，[株式会社松尾研究所](https://matsuo-institute.com/)**
+AWS と FastAPI を用いた RAG システムを開発．  
+[詳細](experience/matsuo-institute/)
+
+### 組込みリアルタイムシステムに関する研究
+**2025.04 - Present，[名古屋大学情報学研究科 高田・松原研究室](https://www.ertl.jp/)**
+マイコン向け NPU の振舞い関する研究．  
+[詳細](experience/takada-matsubara-lab/)
+
+### 長期インターンシップ
+**2025.03 - 2025.10，[株式会社UNAIIT](https://unaiit.com/)**
+建設業界向けのフルスタック Web アプリケーションを開発．  
+[詳細](experience/unaiit/)
+
+### 名古屋大学 情報学部 コンピュータ科学科 ／ 大学院情報学研究科 情報システム学専攻
+**2022.04 - Present，[名古屋大学情報学部／大学院情報学研究科](https://www.i.nagoya-u.ac.jp/)**
+コンピュータサイエンスの基礎，低レイヤ実装，Web，機械学習などを学習．  
+[詳細](experience/nagoya-university/)
+
+## 研究活動 {#research}
+
+組込み・自動運転領域のリアルタイムシステムを中心に，実行環境に近い層からアプリケーションの振る舞いを扱っています．研究室でのマイコン向け研究と，株式会社ティアフォーでの Autoware に関する活動は，どちらもシステムソフトウェアとリアルタイム性への関心につながっています．
+
+### Autoware のリアルタイム性
+**2026.03 - Present，[株式会社ティアフォー](https://tier4.jp/)**
+*自動運転ソフトウェアのリアルタイム性改善に向けて，システムレベルの変更が与える影響を評価．*
+
+- ROS ベースの Autoware に対して，ベンチマークや影響分析を進めています．
+- Linux，C++，ROS など，実行環境に近い技術を扱っています．
 
 `C++` `Linux` `ROS` `Autoware`
 
 [詳細](experience/tier-iv/)
 
-### Software Platform Researcher | Takada-Matsubara Laboratory
-**2025.04 - Present**
-*組込みコンピューティング領域のソフトウェアプラットフォームを研究．*
+### マイコン向け NPU の振舞い
+**2025.04 - Present，[名古屋大学情報学研究科 高田・松原研究室](https://www.ertl.jp/)**
+*リアルタイムアプリケーションを対象に，制約の強い組込み環境で NPU を扱うためのスケジューリングを研究．*
 
-- マイコン上のリアルタイムアプリケーションを対象に，NPU スケジューラに関する研究開発を進めています．
-- 制約の強い環境での実行時間，資源管理，実装可能性に関心があります．
+- マイコン上のリアルタイムアプリケーションを対象に，NPU の振舞いに関する研究を実施しています．
+- 実行時間，資源管理，実装可能性を意識しながら取り組んでいます．
 
 `C` `FreeRTOS` `Embedded` `NPU`
 
 [詳細](experience/takada-matsubara-lab/)
 
-### Data Science Intern | Matsuo Institute, Inc.
-**2025.10 - 2026.03**
+### 成果・発表 {#publications}
+- 小林,直太郎, 朱,義文, 松原,豊, 本田,晋也, 高田,広章, 2026, NPU搭載マイクロコントローラにおける推論処理の応答性評価: 情報処理学会, 1–9 p. 
+  `研究報告` `口頭発表` [リンク](https://ipsj.ixsq.nii.ac.jp/records/2008423)
+
+
+## Web・AIアプリケーション開発 {#web-ai}
+
+### 長期インターンシップ
+**2025.10 - 2026.03，[株式会社松尾研究所](https://matsuo-institute.com/)**
 *AWS と FastAPI を用いた RAG システムを開発．*
 
 - 大規模な文書データから必要な情報を提示するシステムを開発．
@@ -53,8 +89,8 @@ highlights:
 
 [詳細](experience/matsuo-institute/)
 
-### Web Developer Intern | UNAIIT Inc.
-**2025.03 - 2025.10**
+### 長期インターンシップ
+**2025.03 - 2025.10，[株式会社UNAIIT](https://unaiit.com/)**
 *建設業界向けのフルスタック Web アプリケーションを開発．*
 
 - 企画・設計段階から Web アプリケーション開発に参加．
@@ -64,8 +100,10 @@ highlights:
 
 [詳細](experience/unaiit/)
 
-### 名古屋大学 情報学部 | Nagoya University
-**2022.04 - Present**
+## 大学での学び
+
+### 名古屋大学 情報学部 コンピュータ科学科
+**2022.04 - Present，[名古屋大学 情報学部](https://www.i.nagoya-u.ac.jp/school-of-informatics/)**
 *情報学を専攻し，アルゴリズム，計算機アーキテクチャ，機械学習，理論計算機科学などを学習．*
 
 - コンピュータサイエンスの基礎と，システム寄りの実装力を継続的に学習．
@@ -74,22 +112,6 @@ highlights:
 `C` `C++` `Python` `Haskell`
 
 [詳細](experience/nagoya-university/)
-
-
-## スキルセット {#skills}
-
-### System Software / Low-level
-C/C++，Linux，ROS，FreeRTOS など，実行環境に近い層の実装と評価に関心があります．研究や実験を通じて，リアルタイム性，資源制約，性能評価を意識した実装に取り組んでいます．
-`C` `C++` `Linux` `ROS` `FreeRTOS` `STM32` `Zephyr`
-
-### Full-stack Web
-フロントエンドからバックエンドまで，実際に動くプロダクトとしてまとめる実装を経験しています．画面，API，データ永続化，クラウド環境まで，必要な範囲を横断して実装します．
-`TypeScript` `React` `Vue.js` `Next.js` `Nuxt` `FastAPI` `Flask` `ASP.NET`
-
-### Tools / Environment
-日常的な開発環境や再現性のある環境構築にも関心があります．環境構築やワークフローを整えることで，継続的に更新しやすい開発体験を重視しています．
-`Git` `GitHub` `Docker` `AWS` `Nix` `Emacs`
-
 
 ## 制作物 {#projects}
 
@@ -124,26 +146,19 @@ Express，EJS，MongoDB で作成したシンプルなタスク管理 Web アプ
 
 [詳細](projects/taskflow/) / [GitHub](https://github.com/naok-000/taskflow) / [Demo](https://taskflow-qoay.onrender.com/)
 
+## スキルセット {#skills}
 
-## 研究 {#research}
+### System Software / Low-level
+C/C++，Linux，ROS，FreeRTOS など，実行環境に近い層の実装と評価に関心があります．研究や実験を通じて，リアルタイム性，資源制約，性能評価を意識した実装に取り組んでいます．
+`C` `C++` `Linux` `ROS` `FreeRTOS` `STM32` `Zephyr`
 
-### Autoware のリアルタイム性改善
-ROS ベースの Autoware に対して，システムソフトウェアの観点からリアルタイム性改善を評価しています．ベンチマークや影響分析を通じて，システムレベルの変更がアプリケーションの振る舞いに与える影響を調べています．
+### Full-stack Web
+フロントエンドからバックエンドまで，実際に動くプロダクトとしてまとめる実装を経験しています．画面，API，データ永続化，クラウド環境まで，必要な範囲を横断して実装します．
+`TypeScript` `React` `Vue.js` `Next.js` `Nuxt` `FastAPI` `Flask` `ASP.NET`
 
-`Autoware` `ROS` `Linux` `C++`
-
-### マイコン向け NPU スケジューラ
-リアルタイムアプリケーションを対象に，制約の強い組込み環境で NPU を扱うためのスケジューリングを研究しています．実行時間や資源制約が厳しい環境で，推論処理をどのように扱うべきかに関心があります．
-
-`Embedded` `NPU` `FreeRTOS` `Real-time`
-
-
-## 発表実績 {#publications}
-
-### 発表実績を整理中 (TBD)
-公開情報として正確に載せられる内容から順に追加していきます．研究発表・登壇・論文の情報は，タイトル，会場，日付，リンクを確認した上で追加します．
-
-`Research` `Presentation`
+### Tools / Environment
+日常的な開発環境や再現性のある環境構築にも関心があります．環境構築やワークフローを整えることで，継続的に更新しやすい開発体験を重視しています．
+`Git` `GitHub` `Docker` `AWS` `Nix` `Emacs`
 
 
 ## 最近気になる技術 {#interests}
