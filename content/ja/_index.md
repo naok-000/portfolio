@@ -99,6 +99,7 @@ Web・AI 開発では，業務システムや RAG を対象に，フロントエ
 
 `個人開発・学習`
 
+- [orgo](https://github.com/naok-000/orgo) — org-roam のノート閲覧・検索・リンク構造の可視化により，Emacs での知識管理を効率化するツール．
 - [taskflow](https://github.com/naok-000/taskflow) — `Express` `EJS` `MongoDB` による，初めてのフルスタック Web アプリケーション．[Demo](https://taskflow-qoay.onrender.com/)
 - [markdown-formatter-ja](https://github.com/naok-000/markdown-formatter-ja) — `Rust` 製の日本語 Markdown フォーマッタ（開発中）．
 - [tidy-bookmark](https://github.com/naok-000/tidy-bookmark) — `Go` と TDD を学ぶための CLI ツール．

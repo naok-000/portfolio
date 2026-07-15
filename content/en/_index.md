@@ -99,6 +99,7 @@ April 2022 - March 2026 `Undergraduate`
 
 `Personal Projects & Learning`
 
+- [orgo](https://github.com/naok-000/orgo) — a tool that streamlines knowledge management in Emacs through org-roam note browsing, search, and link visualization.
 - [taskflow](https://github.com/naok-000/taskflow) — my first full-stack web application, built with `Express`, `EJS`, and `MongoDB`. [Demo](https://taskflow-qoay.onrender.com/)
 - [markdown-formatter-ja](https://github.com/naok-000/markdown-formatter-ja) — a Japanese Markdown formatter written in `Rust` (in progress).
 - [tidy-bookmark](https://github.com/naok-000/tidy-bookmark) — a CLI tool for learning `Go` and TDD.
