@@ -1,9 +1,6 @@
 ---
 title: "gpu-reservation"
 summary: "共有 GPU サーバ向けの予約管理と AI 入力支援アプリケーション．講座の優秀生に選出．"
-period: "2025.07"
-status: "完了"
-weight: 20
 lastmod: 2026-07-13
 ---
 

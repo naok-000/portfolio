@@ -7,9 +7,6 @@ disableKinds = ["taxonomy", "term", "RSS", "section"]
 [params]
   author = "Naotaro Kobayashi"
   github = "https://github.com/naok-000"
-  linkedin = "https://www.linkedin.com/in/naotaro-kobayashi-48830631a/"
-  x = "https://x.com/nao_k000"
-  email = "naotaro.kobayashi.000@gmail.com"
 
 [languages]
   [languages.ja]

@@ -1,9 +1,6 @@
 ---
 title: "AI Engineering Intern | Matsuo Institute, Inc."
 summary: "Designed, built, and evaluated a legal-document RAG system with AWS and FastAPI for the construction and facilities industry."
-period: "2025.10 - 2026.02"
-status: "Completed"
-weight: 30
 lastmod: 2026-07-13
 ---
 

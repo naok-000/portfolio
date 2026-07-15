@@ -1,5 +1,5 @@
 {{ define "main" }}
-  <article class="section standalone-page">
+  <article class="standalone-page">
     <div class="section__header">
       {{ with .Section }}<p class="eyebrow">{{ i18n (printf "section_%s" .) | default . }}</p>{{ end }}
       <h1>{{ .Title }}</h1>

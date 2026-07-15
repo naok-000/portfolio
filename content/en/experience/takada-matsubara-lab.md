@@ -1,9 +1,6 @@
 ---
 title: "Embedded Real-Time Systems Research | Takada-Matsubara Laboratory"
 summary: "Research on embedded real-time systems. Quantitatively evaluated the responsiveness of NPU-equipped microcontrollers in my undergraduate thesis."
-period: "2025.04 - Present"
-status: "Ongoing"
-weight: 20
 lastmod: 2026-07-13
 ---
 

@@ -1,9 +1,6 @@
 ---
 title: "学生エンジニア｜株式会社ティアフォー"
 summary: "Autoware のリアルタイム性保証に向けた，PREEMPT_RT 環境での計測・分析．"
-period: "2026.03 - 現在"
-status: "進行中"
-weight: 10
 lastmod: 2026-07-13
 ---
 

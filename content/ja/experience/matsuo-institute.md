@@ -1,9 +1,6 @@
 ---
 title: "AIエンジニアリング・インターン｜株式会社松尾研究所"
 summary: "建設・設備業界向けシステムの法令 RAG を，AWS と FastAPI で設計・構築・評価．"
-period: "2025.10 - 2026.02"
-status: "終了"
-weight: 30
 lastmod: 2026-07-13
 ---
 

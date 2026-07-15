@@ -244,25 +244,6 @@ main,
   gap: 4px;
 }
 
-.highlight-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  padding: 0;
-  list-style: none;
-  margin: 0;
-}
-
-.highlight-list li {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  padding: 3px 8px;
-  background: var(--surface-2);
-  border: 1px solid var(--line);
-  border-radius: 4px;
-  color: var(--muted);
-}
-
 .profile-contact {
   display: inline-block;
   margin-top: 16px;
@@ -372,24 +353,6 @@ main,
   margin-bottom: 16px;
 }
 
-.portfolio-content h3+p strong {
-  display: block;
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
-  color: var(--text);
-  font-weight: 700;
-  margin-bottom: 4px;
-}
-
-.portfolio-content h3+p em {
-  display: block;
-  font-style: normal;
-  font-size: 0.92rem;
-  color: var(--muted);
-  margin-top: 2px;
-  font-weight: 400;
-}
-
 .portfolio-content li {
   color: var(--text);
   margin-bottom: 8px;
@@ -428,12 +391,6 @@ main,
   margin-bottom: 6px;
   display: inline-block;
   white-space: nowrap;
-}
-
-.portfolio-content hr {
-  border: none;
-  border-top: 1px solid var(--line);
-  margin: 40px 0;
 }
 
 /* Standalone Pages */
