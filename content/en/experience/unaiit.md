@@ -1,7 +1,7 @@
 ---
 title: "Software Engineering Intern | UNAIIT Inc."
 summary: "Developed web applications for the construction industry, from frontend to backend."
-lastmod: 2026-07-13
+lastmod: 2026-07-15
 ---
 
 ## Background and Problem

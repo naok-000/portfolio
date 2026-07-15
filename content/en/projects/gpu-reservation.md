@@ -1,7 +1,7 @@
 ---
 title: "gpu-reservation"
 summary: "A reservation management and AI-assisted input application for shared GPU servers. Recognized as a top-performing course project."
-lastmod: 2026-07-13
+lastmod: 2026-07-15
 ---
 
 ## Background and Problem

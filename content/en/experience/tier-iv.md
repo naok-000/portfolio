@@ -1,7 +1,7 @@
 ---
 title: "Student Engineer, Systems Software | TIER IV, Inc."
 summary: "Measurement and analysis under PREEMPT_RT as ongoing work toward real-time guarantees for Autoware."
-lastmod: 2026-07-13
+lastmod: 2026-07-15
 ---
 
 ## Background and Problem

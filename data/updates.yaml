@@ -1,6 +1,6 @@
 # サイトの更新履歴．新しいものを上に追加する．
-# date: 表示用の年月 / ja, en: 各言語の本文
+# date: 表示用の日付 / ja, en: 各言語の本文
 # 掲載対象はコンテンツの追加・大幅な改稿のみ．誤字修正やスタイル調整は載せない．
-- date: "2026.07"
+- date: "2026.07.15"
   ja: "スキル，経験，プロジェクト，発表をホームで一覧できる1ページ中心の構成へ再設計．詳細ページへの入口を各経験の項目へ統一．"
   en: "Redesigned the site around one complete homepage covering skills, experience, projects, and publications, with detail pages linked only from their corresponding entries."
