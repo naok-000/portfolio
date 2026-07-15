@@ -15,13 +15,11 @@ The default language is Japanese. English pages are served under `/en/`.
 
 Edit Markdown files under `content/ja` and `content/en`.
 
-- `experience/`: education, internships, and work
-- `projects/`: portfolio projects
-- `research/`: research topics
-- `publications/`: presentation/publication entries
-- `interests/`: current personal interests
+- `_index.md`: complete portfolio overview, including skills, experience, projects, publications, and contact details
+- `experience/`: detailed case studies linked only from the homepage overview
+- `projects/`: detailed project case studies linked only from the homepage overview
 
-Use `archetypes/publication.md` when adding publication entries.
+Section list pages are disabled so that the homepage remains the canonical index.
 
 ## Build
 

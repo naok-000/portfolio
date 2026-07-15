@@ -1,68 +1,35 @@
-[nav_about]
+[nav_overview]
 other = "概要"
-
-[nav_experience]
-other = "経験"
 
 [nav_skills]
 other = "スキル"
 
-[nav_projects]
-other = "制作物"
-
-[nav_research]
-other = "研究"
+[nav_experience]
+other = "経験・プロジェクト"
 
 [nav_publications]
-other = "発表実績"
-
-[nav_interests]
-other = "興味"
+other = "発表・資格"
 
 [nav_contact]
 other = "連絡先"
 
-[section_experience]
-other = "経験"
+[nav_updates]
+other = "更新履歴"
 
-[section_skills]
-other = "スキルセット"
+[last_updated]
+other = "最終更新"
+
+[section_experience]
+other = "経歴"
 
 [section_projects]
 other = "制作物"
 
-[section_research]
-other = "研究"
+[language_switcher]
+other = "言語を切り替える"
 
-[section_publications]
-other = "発表実績"
+[theme_toggle]
+other = "表示テーマを切り替える"
 
-[section_interests]
-other = "最近気になる技術"
-
-[section_contact]
-other = "連絡先"
-
-[intro_experience]
-other = "学業，研究，インターンを時系列で整理しています．背景を追いやすいよう，役割と使った技術を短くまとめています．"
-
-[intro_skills]
-other = "低レイヤから Web まで、実務・研究・個人開発で触れている技術を用途別に整理しています。"
-
-[intro_projects]
-other = "実装範囲、技術選定、成果が分かるものを優先して掲載しています。"
-
-[intro_research]
-other = "現在取り組んでいる研究テーマと、その技術的な関心領域です。"
-
-[intro_publications]
-other = "発表・登壇・論文などをここに追加していきます。"
-
-[intro_interests]
-other = "直接の実績だけでなく、今後深掘りしていきたい技術領域です。"
-
-[contact_copy]
-other = "GitHub、LinkedIn、X、メールから連絡できます。"
-
-[open_link]
-other = "開く"
+[primary_navigation]
+other = "メインナビゲーション"

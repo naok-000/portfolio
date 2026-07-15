@@ -26,14 +26,14 @@
           <span>{{ .Site.Title }}</span>
         </a>
         <div class="header-controls">
-          <div class="language-switcher" aria-label="Language switcher">
+          <div class="language-switcher" aria-label="{{ i18n "language_switcher" }}">
             {{ range .AllTranslations }}
               <a href="{{ .RelPermalink }}"{{ if eq .Language.Lang $.Site.Language.Lang }} aria-current="true"{{ end }}>
                 {{ .Language.Lang }}
               </a>
             {{ end }}
           </div>
-          <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+          <button id="theme-toggle" class="theme-toggle" aria-label="{{ i18n "theme_toggle" }}" title="{{ i18n "theme_toggle" }}">
             <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="12" cy="12" r="5"></circle>
               <line x1="12" y1="1" x2="12" y2="3"></line>
@@ -52,14 +52,11 @@
         </div>
       </div>
       {{ $home := .Site.Home.RelPermalink }}
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a href="{{ $home }}#about">{{ i18n "nav_about" }}</a>
-        <a href="{{ $home }}#experience">{{ i18n "nav_experience" }}</a>
+      <nav class="site-nav" aria-label="{{ i18n "primary_navigation" }}">
+        <a href="{{ $home }}#about">{{ i18n "nav_overview" }}</a>
         <a href="{{ $home }}#skills">{{ i18n "nav_skills" }}</a>
-        <a href="{{ $home }}#projects">{{ i18n "nav_projects" }}</a>
-        <a href="{{ $home }}#research">{{ i18n "nav_research" }}</a>
+        <a href="{{ $home }}#experience">{{ i18n "nav_experience" }}</a>
         <a href="{{ $home }}#publications">{{ i18n "nav_publications" }}</a>
-        <a href="{{ $home }}#interests">{{ i18n "nav_interests" }}</a>
         <a href="{{ $home }}#contact">{{ i18n "nav_contact" }}</a>
       </nav>
     </header>
@@ -70,7 +67,10 @@
 
     <footer class="site-footer">
       <p>&copy; {{ now.Format "2006" }} {{ .Site.Params.author }}</p>
-      <a href="{{ .Site.Params.github }}">GitHub</a>
+      <div class="site-footer__links">
+        <a href="{{ "updates/" | relLangURL }}">{{ i18n "nav_updates" }}</a>
+        <a href="{{ .Site.Params.github }}">GitHub</a>
+      </div>
     </footer>
     <script src="{{ "js/theme.js" | relURL }}" defer></script>
   </body>

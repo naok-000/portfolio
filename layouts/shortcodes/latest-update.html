@@ -1,0 +1,9 @@
+{{- with index hugo.Data.updates 0 -}}
+  {{- $text := index . site.Language.Lang | default .ja -}}
+  <ul class="updates-list" aria-label="{{ i18n "last_updated" }}">
+    <li>
+      <span class="updates-list__date">{{ .date }}</span>
+      <span class="updates-list__text">{{ $text }} <a href="{{ "updates/" | relLangURL }}">{{ i18n "nav_updates" }}</a></span>
+    </li>
+  </ul>
+{{- end -}}

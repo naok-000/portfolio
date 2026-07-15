@@ -1,10 +1,6 @@
 .DS_Store
 .direnv/
 .hugo_build.lock
-.next/
-node_modules/
-next-env.d.ts
-out/
 public/
 resources/_gen/
 result

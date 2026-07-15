@@ -2,15 +2,15 @@
   <div class="homepage-layout">
     <header id="about" class="profile-head">
       {{ with .Params.name }}
-        <img class="profile-avatar" src="{{ "images/profile.jpg" | relURL }}" alt="{{ . }}">
+        <img class="profile-avatar" src="{{ "images/profile.jpg" | relURL }}" alt="{{ $.Params.avatarAlt | default . }}">
       {{ end }}
       <div class="profile-meta">
         <h1>{{ .Params.name }}</h1>
         <p class="headline">{{ .Params.headline }}</p>
         <div class="profile-details">
-          {{ with .Params.role }}<div><strong>Role:</strong> {{ . }}</div>{{ end }}
-          {{ with .Params.location }}<div><strong>Location:</strong> {{ . }}</div>{{ end }}
-          {{ with .Params.status }}<div><strong>Status:</strong> {{ . }}</div>{{ end }}
+          {{ with .Params.role }}<div><strong>{{ $.Params.roleLabel | default "Role" }}:</strong> {{ . }}</div>{{ end }}
+          {{ with .Params.location }}<div><strong>{{ $.Params.locationLabel | default "Location" }}:</strong> {{ . }}</div>{{ end }}
+          {{ with .Params.status }}<div><strong>{{ $.Params.statusLabel | default "Status" }}:</strong> {{ . }}</div>{{ end }}
         </div>
         {{ with .Params.highlights }}
           <ul class="highlight-list">
@@ -18,6 +18,9 @@
               <li>{{ . }}</li>
             {{ end }}
           </ul>
+        {{ end }}
+        {{ with .Params.contactText }}
+          <a class="profile-contact" href="#contact">{{ . }}</a>
         {{ end }}
       </div>
     </header>

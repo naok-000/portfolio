@@ -1,0 +1,11 @@
+{{- $entries := hugo.Data.updates -}}
+{{- with .Get "limit" -}}{{- $entries = first (int .) $entries -}}{{- end -}}
+<ul class="updates-list">
+  {{- range $entries }}
+  {{- $text := index . site.Language.Lang | default .ja }}
+  <li>
+    <span class="updates-list__date">{{ .date }}</span>
+    <span class="updates-list__text">{{ with .link }}<a href="{{ . | relLangURL }}">{{ $text }}</a>{{ else }}{{ $text }}{{ end }}</span>
+  </li>
+  {{- end }}
+</ul>
