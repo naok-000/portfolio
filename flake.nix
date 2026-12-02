@@ -17,6 +17,7 @@
           default = pkgs.mkShell {
             packages = [
               pkgs.hugo
+              pkgs.prettier
             ];
           };
         });

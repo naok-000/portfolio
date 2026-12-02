@@ -1,7 +1,7 @@
 ---
-title: "AI Engineering Intern | Matsuo Institute, Inc."
+title: "AI Engineering Intern @ Matsuo Institute, Inc."
 summary: "Designed, built, and evaluated a legal-document RAG system with AWS and FastAPI for the construction and facilities industry."
-lastmod: 2026-07-15
+lastmod: 2026-12-02
 ---
 
 ## Background and Problem
@@ -12,9 +12,9 @@ I joined a project developing a system that supports work in the construction an
 
 I was responsible for designing, building, and evaluating a RAG system over legal documents.
 
-- Investigated AWS Bedrock and Knowledge Bases, and designed, built, and validated the RAG system.
+- Designed, built, and validated a RAG system using AWS Bedrock and Knowledge Bases.
 - Integrated it into the existing FastAPI-based system.
-- Implemented evaluation scripts, including parallel execution and log storage, to check retrieval quality.
+- Implemented evaluation scripts to check retrieval quality.
 - Investigated and validated OCR technologies.
 
 ## Technical Challenge
