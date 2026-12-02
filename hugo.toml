@@ -17,7 +17,7 @@ disableKinds = ["taxonomy", "term", "RSS", "section"]
     title = "小林 直太郎"
     [languages.ja.params]
       author = "小林 直太郎"
-      description = "計測と検証を軸に，組込み・リアルタイムシステムから Web まで取り組む小林直太郎のポートフォリオ"
+      description = "組込み・リアルタイムシステムの研究と Web・AI 開発に取り組む小林直太郎のポートフォリオ"
 
   [languages.en]
     locale = "en-US"
@@ -27,4 +27,4 @@ disableKinds = ["taxonomy", "term", "RSS", "section"]
     title = "Naotaro Kobayashi"
     [languages.en.params]
       author = "Naotaro Kobayashi"
-      description = "Portfolio of Naotaro Kobayashi, a software engineer building dependable systems through measurement and verification"
+      description = "Portfolio of Naotaro Kobayashi, working on embedded and real-time systems research and web and AI development"

@@ -1,14 +1,14 @@
 ---
 name: "Naotaro Kobayashi"
-headline: "Software engineer building dependable systems through measurement and verification"
+headline: "Embedded & Real-Time Systems / Web & AI Development"
 avatarAlt: "Profile icon of Naotaro Kobayashi"
-roleLabel: "Role"
+roleLabel: "Affiliation"
 role: "Master's Student / Student Engineer at TIER IV"
 locationLabel: "Location"
 location: "Nagoya, Japan"
 statusLabel: "Status"
 status: "Expected graduation: March 2028"
-contactText: "Get in touch"
+contactText: "Contact"
 ---
 
 At Nagoya University, I research embedded and real-time systems. I measure and analyze runtime behavior in NPU-equipped microcontrollers and Autoware.
@@ -21,89 +21,121 @@ In web and AI development, I have implemented business applications and RAG syst
 
 Technologies I have used in professional work, research, and personal projects, together with their main contexts.
 
-- **Embedded & real-time** — `C` `C++` `Linux` `ROS 2` `FreeRTOS` `PREEMPT_RT` `CARET` `perf` `ftrace`. Used for evaluating NPU-equipped microcontrollers and analyzing Autoware's real-time behavior.
-- **Backend & AI** — `Python` `FastAPI` `Flask` `ASP.NET` `RAG` `AWS Bedrock` `Google Gemini`. Used for legal retrieval, evaluation pipelines, business applications, and reservation management.
+- **Embedded & real-time** — `C` `C++` `CUDA` `Linux` `ROS 2` `FreeRTOS` `PREEMPT_RT` `LTTng` `ftrace`. Used for evaluating NPU-equipped microcontrollers, analyzing Autoware's real-time behavior, and accelerating algorithms on GPUs.
+- **Backend & AI** — `Python` `FastAPI` `Flask` `ASP.NET` `RAG` `AWS Bedrock` `Gemini`. Used for legal retrieval, evaluation pipelines, business applications, and reservation management.
 - **Frontend** — `TypeScript` `Nuxt` `Vue` `Vuetify` `Pinia` `EJS`. Used from interface design through implementation in professional and personal projects.
 - **Databases & operations** — `SQL Server` `SQLite` `MongoDB` `Docker` `Nginx` `Azure` `Git / GitHub` `Nix`. Used for data management, runtime environments, and deployment.
 - **Learning & exploring** — `Go` `Rust` `Kubernetes` `Emacs`.
 
 ## Experience & Projects {#experience}
 
-Education, research, professional experience, and personal projects are listed together in reverse chronological order. Detail pages are provided only when they add useful context about the problem and decision process.
+Listed roughly in reverse chronological order. Some entries link to a detail page.
 
-### Master's Program @ Nagoya University Graduate School of Informatics
+Jump to:
+
+- [Master's Program @ Nagoya University Graduate School of Informatics](#master-degree)
+
+- [Summer Internship @ Fixstars Corporation](#fixstars)
+
+- [Student Engineer @ TIER IV, Inc.](#tier-iv)
+
+- [Embedded and Real-Time Systems Research @ Takada-Matsubara Laboratory](#takada-matsubara-lab)
+
+- [AI Engineering Intern @ Matsuo Institute, Inc.](#matsuo-institute)
+
+- [GPU Server Reservation System](#gpu-reservation)
+
+- [Software Engineering Intern @ UNAIIT Inc.](#unaiit)
+
+- [Computer Science @ Nagoya University School of Informatics](#bachelor-degree)
+
+- [Other Personal Projects](#personal-projects)
+
+---
+
+### Master's Program @ Nagoya University Graduate School of Informatics {#master-degree}
 
 April 2026 - March 2028 (expected) `Graduate School`
 
-- **Program** — Master's Program in Computing and Software Systems, Graduate School of Informatics.
-- **Focus** — Embedded and real-time systems.
+- **Program:** Master's Program in Computing and Software Systems, Graduate School of Informatics (Takada-Matsubara Laboratory).
 
-### Student Engineer @ TIER IV, Inc.
+### Summer Internship @ Fixstars Corporation {#fixstars}
 
-March 2026 - Present `Professional & Research`
+September 2026 - October 2026 `Internship` `Software Engineer`
 
-- **Role & scope** — Student engineer measuring and analyzing Autoware under PREEMPT_RT as part of ongoing work toward real-time guarantees.
-- **Current work** — Tracing the path from sensor-data acquisition to ROS 2 callback execution and investigating latency sources and configurations across the OS, drivers, and middleware.
-- **Technologies** — `C++` `ROS 2` `Linux` `PREEMPT_RT` `CARET` `perf` `ftrace`.
+- **Overview:** Completed a 15-day full-time internship as a software engineer, investigating, implementing, and accelerating algorithms for machine-learning training infrastructure.
+- **Technologies:** `C++` `CUDA` `GPU` `Mathematical Optimization` `GitLab`.
+
+### Student Engineer @ TIER IV, Inc. {#tier-iv}
+
+March 2026 - Present `R&D`
+
+- **Overview:** Student engineer measuring and analyzing Autoware under PREEMPT_RT as part of ongoing work toward real-time guarantees. Tracing the path from sensor-data acquisition to ROS 2 callback execution and investigating latency sources and configurations across the OS, drivers, and middleware.
+- **Technologies:** `Linux` `ROS 2` `Autoware` `PREEMPT_RT` `LTTng` `ftrace`.
 
 [Details](experience/tier-iv/)
 
-### Embedded and Real-Time Systems Research @ Takada-Matsubara Laboratory
+### Embedded and Real-Time Systems Research @ Takada-Matsubara Laboratory {#takada-matsubara-lab}
 
 April 2025 - Present `Research`
 
-- **Role & scope** — Refined the research question, implemented a measurement environment on the STM32N6570-DK, conducted experiments and analysis, and wrote the paper.
-- **Outcome** — Evaluated 12 task combinations and found that non-preemptible NPU execution intervals were the dominant factor, increasing worst-case response time by up to 235 µs. Published the results as an IPSJ SIG technical report.
-- **Technologies** — `C` `FreeRTOS` `STM32` `NPU` `ST Neural-ART`.
+- **Overview:** Refined the research question, implemented a measurement environment on the STM32N6570-DK, conducted experiments and analysis, and wrote the paper. Evaluated 12 task combinations and confirmed that the increase in worst-case response time almost matches the length of non-preemptible NPU execution intervals, concluding that this blocking is the dominant factor.
+- **Outcome:** Published the results as an IPSJ SIG technical report.
+- **Technologies:** `C` `FreeRTOS` `STM32` `NPU` `MCU`.
 
 [Details](experience/takada-matsubara-lab/)
 
-### AI Engineering Intern @ Matsuo Institute, Inc.
+### AI Engineering Intern @ Matsuo Institute, Inc. {#matsuo-institute}
 
 October 2025 - February 2026 `Internship`
 
-- **Role & scope** — Designed, built, integrated, and evaluated a legal-document RAG system for a construction and facilities application.
-- **Outcome** — Implemented a repeatable evaluation workflow with parallel execution and structured logging to compare retrieval settings and answer quality.
-- **Technologies** — `Python` `FastAPI` `AWS Bedrock` `Knowledge Bases` `RAG`.
+- **Overview:** Designed, built, integrated, and evaluated a legal-document RAG system for a construction and facilities application.
+- **Outcome:** Implemented a repeatable evaluation workflow with parallel execution and structured logging to compare retrieval settings and answer quality.
+- **Technologies:** `Python` `FastAPI` `AWS Bedrock` `Knowledge Bases` `RAG`.
 
 [Details](experience/matsuo-institute/)
 
-### GPU Server Reservation System
+### GPU Server Reservation System {#gpu-reservation}
 
 July 2025 `Course & Personal Project`
 
-- **Role & scope** — Independently implemented the requirements, interface, API, database, and Docker / Nginx environment.
-- **Outcome** — Completed a reservation system with natural-language input assistance and priority scoring for conflicts; recognized for outstanding performance in the Practical AI Engineering course.
-- **Technologies** — `Python` `FastAPI` `Nuxt` `SQLite` `Docker` `Nginx` `Google Gemini`.
+- **Overview:** Implemented a reservation system with natural-language input assistance and priority scoring for conflicts. Handled everything independently, from design to the interface, API, database, and Docker / Nginx environment.
+- **Outcome:** Recognized for outstanding performance in the Practical AI Engineering course.
+- **Technologies:** `Python` `FastAPI` `Nuxt` `SQLite` `Docker` `Nginx` `Gemini`.
 
 [Details](projects/gpu-reservation/)
 
-### Software Engineering Intern @ UNAIIT Inc.
+### Software Engineering Intern @ UNAIIT Inc. {#unaiit}
 
 March 2025 - October 2025 `Internship`
 
-- **Role & scope** — Developed construction-industry web applications across the frontend, backend, database, and cloud environment.
-- **Outcome** — Implemented a 360-degree image-management interface, deterioration assessment and repair-planning features, and an AI chatbot prototype; also investigated and improved unintended serialization of API requests.
-- **Technologies** — `TypeScript` `Nuxt` `Flask` `ASP.NET` `SQL Server` `Azure`.
+- **Overview:** Developed construction-industry web applications across the frontend, backend, database, and cloud environment.
+- **Outcome:** Implemented a 360-degree image-management application, deterioration assessment and repair-planning features, and an AI chatbot.
+- **Technologies:** `TypeScript` `Nuxt` `Flask` `ASP.NET` `SQL Server` `Azure`.
 
 [Details](experience/unaiit/)
 
-### Computer Science @ Nagoya University School of Informatics
+### Computer Science @ Nagoya University School of Informatics {#bachelor-degree}
 
 April 2022 - March 2026 `Undergraduate`
 
-- **Program** — B.S. in Computer Science, School of Informatics.
-- **Thesis** — Response-time evaluation of inference processing on an NPU-equipped microcontroller.
+- **Program:** Department of Computer Science, School of Informatics.
+- **Degree:** Bachelor of Informatics.
 
-### Other Personal Projects
+### Other Personal Projects {#personal-projects}
 
 `Personal Projects & Learning`
 
-- [orgo](https://github.com/naok-000/orgo) — a tool that streamlines knowledge management in Emacs through org-roam note browsing, search, and link visualization.
-- [taskflow](https://github.com/naok-000/taskflow) — my first full-stack web application, built with `Express`, `EJS`, and `MongoDB`. [Demo](https://taskflow-qoay.onrender.com/)
-- [markdown-formatter-ja](https://github.com/naok-000/markdown-formatter-ja) — a Japanese Markdown formatter written in `Rust` (in progress).
-- [tidy-bookmark](https://github.com/naok-000/tidy-bookmark) — a CLI tool for learning `Go` and TDD.
-- [portfolio](https://github.com/naok-000/portfolio) — this site, built with `Hugo`, `Nix`, and `GitHub Pages`.
+- [orgo](https://github.com/naok-000/orgo)
+  - A tool and Emacs plugin for browsing, searching, and visualizing the link structure of org-roam notes in a web browser.
+- [taskflow](https://github.com/naok-000/taskflow)
+  - A full-stack web application built with `Express`, `EJS`, and `MongoDB`. The first application I built on my own.
+- [markdown-formatter-ja](https://github.com/naok-000/markdown-formatter-ja)
+  - A Japanese Markdown formatter written in `Rust`.
+- [tidy-bookmark](https://github.com/naok-000/tidy-bookmark)
+  - A simple CLI tool for managing bookmarks. Built with as little AI assistance as possible, partly to learn `Go` and TDD.
+- [portfolio](https://github.com/naok-000/portfolio)
+  - This site, built with `Hugo`, `Nix`, and `GitHub Pages`.
 
 ## Publications & Credentials {#publications}
 

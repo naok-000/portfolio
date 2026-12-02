@@ -1,7 +1,7 @@
 ---
-title: "Software Engineering Intern | UNAIIT Inc."
+title: "Software Engineering Intern @ UNAIIT Inc."
 summary: "Developed web applications for the construction industry, from frontend to backend."
-lastmod: 2026-07-15
+lastmod: 2026-12-02
 ---
 
 ## Background and Problem
@@ -14,7 +14,7 @@ I took part in developing several web applications supporting work in the constr
 - Improved the UI, aggregation, and image viewer of a degradation-diagnosis and long-term repair planning system (Flask, SQL Server).
 - Prototyped an AI chatbot feature.
 
-I worked across the stack as needed, from the frontend to the backend (Flask, ASP.NET) and the cloud environment (Azure), including authentication and database-backed data management.
+I worked across the stack as needed, from the frontend (Nuxt) to the backend (Flask, ASP.NET) and the cloud environment (Azure), including authentication and database-backed data management.
 
 ## Technical Challenge
 

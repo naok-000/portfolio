@@ -1,7 +1,7 @@
 ---
-title: "Student Engineer, Systems Software | TIER IV, Inc."
+title: "Student Engineer @ TIER IV, Inc."
 summary: "Measurement and analysis under PREEMPT_RT as ongoing work toward real-time guarantees for Autoware."
-lastmod: 2026-07-15
+lastmod: 2026-12-02
 ---
 
 ## Background and Problem
@@ -10,13 +10,13 @@ Autonomous driving systems must complete perception, planning, and control withi
 
 ## My Role
 
-As a member of the system software team, I measure and analyze how job response times and execution predictability change with and without PREEMPT_RT, targeting ROS 2-based Autoware.
+As a member of the system software team, I target ROS 2-based Autoware, measuring and analyzing how job response times change with and without PREEMPT_RT and how predictability can be guaranteed.
 
 ## What I Work On
 
 - Measuring job execution times, response times, and sources of latency, tracing application-level latency down to OS-level behavior.
-- Analyzing how scheduling, preemption, interrupts, and synchronization affect performance and predictability.
-- Using tracing tools such as CARET, perf, and ftrace for measurement.
+- Analyzing how task-management mechanisms such as scheduling, preemption, interrupts, and synchronization affect performance and predictability.
+- Using tracing tools such as LTTng and ftrace for measurement.
 
 ## Relation to My Master's Research
 
@@ -32,7 +32,7 @@ In real systems with complex software stacks, latency spikes and variance matter
 
 ## Technologies and Links
 
-`C++` `ROS 2` `Linux` `PREEMPT_RT` `Autoware`
+`Linux` `ROS 2` `Autoware` `PREEMPT_RT` `LTTng` `ftrace`
 
 - [TIER IV official website](https://tier4.co.jp/)
 

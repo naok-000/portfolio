@@ -1,6 +1,9 @@
 # サイトの更新履歴．新しいものを上に追加する．
 # date: 表示用の日付 / ja, en: 各言語の本文
 # 掲載対象はコンテンツの追加・大幅な改稿のみ．誤字修正やスタイル調整は載せない．
+- date: "2026.12.02"
+  ja: "フィックスターズでの夏季インターンシップを追加．経験・プロジェクトに各項目への目次を設け，各項目の記載を最新の内容に更新．プロフィールの見出しを改訂．"
+  en: "Added the summer internship at Fixstars, added a jump list to Experience & Projects, updated each entry to reflect current work, and revised the profile headline."
 - date: "2026.07.15"
   ja: "スキル，経験，プロジェクト，発表をホームで一覧できる1ページ中心の構成へ再設計．詳細ページへの入口を各経験の項目へ統一．"
   en: "Redesigned the site around one complete homepage covering skills, experience, projects, and publications, with detail pages linked only from their corresponding entries."
